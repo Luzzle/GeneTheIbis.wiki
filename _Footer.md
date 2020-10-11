@@ -1,4 +1,6 @@
-## Standard Commands
+## Command List
+
+### Standard Commands
 
 * **!socials** - Posts the TrashCanArmy linktree in chat
 * **!discord** - Posts the TrashCanArmy Discord invite in chat
