@@ -1,3 +1,2 @@
 ### GeneTheIbis Writeup
-
 > ## Standard Commands
